@@ -47,7 +47,7 @@ We developed **AbaBreak**, a hybrid system combining a physical abacus installat
 
 ---
 
-### Process
+## Process
 
 Our design process followed an iterative, human-centered approach, moving from exploration to refinement. We began by identifying the challenge of supporting student well-being and mental health through short, meaningful breaks that encourage social interaction and focus recovery. Early research and user insights highlighted the need for low-effort, spontaneous ways to connect during long study sessions, forming the foundation for our concept.
 
