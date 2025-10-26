@@ -8,7 +8,7 @@ The poster from the tradeshow highlights the problem of student isolation in the
 
 To summarize, our promotional materials included:
 
-- **Instagram page** [@uqabreak](https://instagram.com/uqabreak) used to share updates, photos, and community engagement posts — planned to utilize the community-feature on the platform for various activities, with the option of automatic updates using the designated hashtag.  
+- **Instagram page** [@uqabreak](https://instagram.com/uqabreak) used to share updates, photos, and community engagement posts. Planned to utilize the community-feature on the platform for various activities, with the option of automatic updates using the designated hashtag.  
 - **Printed A5 handouts** with QR codes linking to Instagram.  
 - **A2 Poster** explaining our design process and concept in a concise manner.  
 - **Physical and digital prototype.**
@@ -33,7 +33,7 @@ Each row corresponds to a different activity (stretching, chatting, mindfulness)
 ### Digital Prototype
 A **web-based simulation** displaying live abacus activity and upcoming group breaks.  
 It shows total participants per activity and links to the Instagram page for updates.  
-No login credentials are required, access is open for those who wish to add activities for others to join.
+Access is open for those who wish to add activities for others to join.
 
 ---
 
@@ -49,23 +49,23 @@ We developed **AbaBreak**, a hybrid system combining a physical abacus installat
 
 ---
 
-# Process
+### Process
 
-Our design process followed an iterative, human-centered approach over twelve weeks, moving from broad exploration to focused refinement.  
+Our design process followed an iterative, human-centered approach over twelve weeks.  
 
-In **Weeks 1–3**, we selected *Health* as our project theme and decided to focus on **student mental health**, specifically addressing stress and social isolation during long study sessions. Early research and observations revealed that students desired short, meaningful breaks that promote well-being without interrupting concentration.  
+In **Weeks 1–3**, we chose *Health* as our theme and focused on **student mental health**, addressing stress and social isolation during long study sessions. Early research showed students wanted short, restorative breaks that support well-being without disrupting concentration.  
 
-Through **context exploration and user research (Weeks 3–5)**, we identified opportunities to foster spontaneous, low-pressure social interaction in study environments. This led to the concept of **AbaBreak** — a hybrid system combining physical and digital interaction to encourage shared micro-breaks among students.  
+Through **context exploration (Weeks 3–5)**, we identified opportunities to foster spontaneous, low-effort social interaction in study spaces, leading to the concept of **AbaBreak**: a hybrid system combining physical and digital interaction to encourage shared micro-breaks.  
 
-During **ideation and concept development (Weeks 6–7)**, several concepts were explored, and the **abacus concept** was selected for its symbolic simplicity and potential to visualize collective participation.  
+During **ideation (Weeks 6–7)**, several ideas were explored before selecting the **abacus concept** for its simplicity and potential to visualize collective participation.  
 
-In **prototyping (Weeks 8–9)**, we created both a **physical abacus prototype** and a **digital interface** showing participation data. During our **Week 9 stand-up with the course supervisor**, we received key feedback: to strengthen the digital component and collect more user input to guide refinement.  
+In **prototyping (Weeks 8–9)**, we built both a physical abacus and a digital interface. A **Week 9 stand-up** with our supervisor emphasized strengthening the digital component and gathering further user input.  
 
-**User testing (Week 10)** showed that the tangible interaction encouraged connection and awareness, while the digital interface sometimes distracted from the simplicity of the experience.  
+**User testing (Week 10)** revealed that tangible interaction fostered connection, while the digital version risked reducing clarity.  
 
-Finally, in **Weeks 11–12**, we refined both prototypes based on feedback — improving the physical design, clarifying activity labels, and simplifying the digital visuals. The improved version was showcased at the **Week 12 tradeshow**, demonstrating how AbaBreak can create small moments of connection and promote student well-being in shared study spaces.
+Finally, in **Weeks 11–12**, we refined both prototypes based on feedback and showcased the improved version at the **Week 12 tradeshow**, highlighting how AbaBreak can create small, shared moments of connection and promote student well-being.  
 
-A more detailed overview of our progress can be found in [its own Wiki Page](https://github.com/TChristoforou/DECO3500/wiki/Project-Progress)
+A detailed timeline of our progress is available in the [Project Progress Wiki Page](https://github.com/TChristoforou/DECO3500/wiki/Project-Progress).
 
 ---
 
