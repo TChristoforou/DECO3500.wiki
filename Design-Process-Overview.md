@@ -6,7 +6,7 @@ An image of our tradeshow stand can be found here: [Images/TradeShowStand.jpg](h
 
 To summarize, our promotional materials included:
 
-- **Instagram page** [@uqabreak](https://instagram.com/uqabreak) used to share updates, photos, and community engagement posts. Planned to utilize the community-feature on the platform for various activities, with the option of automatic updates using the designated hashtag.  
+- **Instagram page** [@uqabreak](https://instagram.com/uqabreak) to share updates, photos, and community engagement posts. Will utilize the community-feature on the platform for various activities, and automatic updates using our hashtag.  
 - **Printed A5 handouts** with QR codes linking to Instagram.  
 - **A2 Poster** explaining our design process and concept in a concise manner.  
 - **Physical and digital prototype.**
