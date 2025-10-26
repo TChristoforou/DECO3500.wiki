@@ -51,80 +51,25 @@ We developed **AbaBreak**, a hybrid system combining a physical abacus installat
 
 # Process
 
-### 1. Research and Context Exploration (Weeks 3–4)
+Our design process followed an iterative, human-centered approach over twelve weeks, moving from broad exploration to focused refinement.  
 
-We observed student behavior in the UQ Central Library and noted long, uninterrupted study sessions with limited conversation or movement. Surveys confirmed that students wanted short, meaningful ways to take breaks that wouldn’t disrupt concentration. 
+In **Weeks 1–3**, we selected *Health* as our project theme and decided to focus on **student mental health**, specifically addressing stress and social isolation during long study sessions. Early research and observations revealed that students desired short, meaningful breaks that promote well-being without interrupting concentration.  
 
-This was a common theme in our own research, where many participants expressed a desire for simple, low-effort activities that could help them reset without losing focus. Several students mentioned feeling guilty or distracted when taking longer breaks, and emphasized that quick, purposeful pauses, especially when shared with others — would make it easier to maintain motivation and well-being throughout the day.  
+Through **context exploration and user research (Weeks 3–5)**, we identified opportunities to foster spontaneous, low-pressure social interaction in study environments. This led to the concept of **AbaBreak** — a hybrid system combining physical and digital interaction to encourage shared micro-breaks among students.  
 
-Academic research also highlighted that belonging and well-being directly influence academic persistence and satisfaction. Recent Australian research shows that students’ sense of belonging in higher education is strongly influenced by their overall educational experience and opportunities to connect with peers outside of class (Crawford et al., 2023). This supports our project’s focus on fostering spontaneous, low-pressure social interactions, as creating informal spaces for connection, such as AbaBreak, directly addresses one of the key predictors of belonging identified in the study.
+During **ideation and concept development (Weeks 6–7)**, several concepts were explored, and the **abacus concept** was selected for its symbolic simplicity and potential to visualize collective participation.  
 
----
+In **prototyping (Weeks 8–9)**, we created both a **physical abacus prototype** and a **digital interface** showing participation data. During our **Week 9 stand-up with the course supervisor**, we received key feedback: to strengthen the digital component and collect more user input to guide refinement.  
 
-### 2. Defining the Problem and Opportunity (Weeks 4–5)
+**User testing (Week 10)** showed that the tangible interaction encouraged connection and awareness, while the digital interface sometimes distracted from the simplicity of the experience.  
 
-We defined the core opportunity as supporting well-being through context-aware, social, and low-effort engagement.  
-Our design goals were to:
-- Encourage small physical and social breaks.  
-- Support spontaneous, low-pressure participation.  
-- Link physical and digital experiences to reinforce belonging.
+Finally, in **Weeks 11–12**, we refined both prototypes based on feedback — improving the physical design, clarifying activity labels, and simplifying the digital visuals. The improved version was showcased at the **Week 12 tradeshow**, demonstrating how AbaBreak can create small moments of connection and promote student well-being in shared study spaces.
+
+A more detailed overview of our progress can be found in [its own Wiki Page](https://github.com/TChristoforou/DECO3500/wiki/Project-Progress)
 
 ---
 
-### 3. Ideation and Concept Development (Weeks 6–7)
-
-We brainstormed multiple concepts, including:
-- Lightweight games like **Jenga** or **Uno** for short study breaks.  
-- A **big board** with open questions (e.g., “What song helps you study?”).  
-- A **collaborative project** for shared participation.  
-- **Study lights** that signal break times.  
-
-After a survey presenting these ideas, participants voted the **abacus concept** as the strongest. We agreed, since it combines tangible simplicity with a symbolic representation of balance and rhythm. It allowed users to participate collectively without words, fostering a sense of community through shared gestures.
-
----
-
-### 4. Prototyping (Weeks 8–9)
-
-We built a physical prototype using **plastic tubes**, **wooden beads**, and **paper labels** to represent activities and timeslots.  
-In parallel, we developed a **digital interface** to mirror abacus activity, display participation counts, and connect to the Instagram feed.  
-The system was designed to function without individual accounts, keeping the experience open and inclusive.
-
----
-
-### 5. User Testing and Evaluation (Week 10)
-
-Testing was conducted at the Central Library with 5 students, in two rounds.
-
-- **Round 1:** Physical Abacus only, with two activities in two time slots.  
-  - Students described it as *“playful”*, *“a good reminder to take a break”*, and *“something that made me talk to someone I didn’t know.”*  
-  - Observations showed that the tangible interaction was intuitive and communal.  
-
-- **Round 2:** Combined physical and digital prototypes.  
-  - Some participants found the combination confusing, suggesting the digital interface distracted from the simplicity of the physical one.
-
-**Key insights:**
-- Tangible interaction made participation feel communal.  
-- Social visibility encouraged others to join.  
-- Instagram connection gave the project identity and continuity.  
-- The digital prototype was confusing when directly paired with the tangible version.
-
----
-
-### 6. Refinement (Weeks 11–12)
-
-Based on user feedback, we improved the prototype for the Week 12 tradeshow:
-- Added **different activities for each column** for better overview.  
-- Refined physical prototype for smoother bead movement and clearer labels.  
-- Redesigned digital interface for **minimal, distraction-free visuals**.
-
-This prototype did also get tested with more users. During this round, we still got some feedback for further suggestions and moderations, but overall it seemed like the adjustments from earlier moved us in a better direction:
-
-<img src="https://github.com/TChristoforou/DECO3500/blob/main/Images/UserTesting.jpeg" width="600">
-
-
----
-
-### 7. Theoretical Foundation
+# Theoretical Foundation
 
 AbaBreak applies theories of **contextual and social computing**, focusing on how technology mediates social awareness in shared spaces.  
 Key theoretical connections include:
@@ -136,7 +81,7 @@ In addition, our design was informed by the Location Framework, which emphasizes
 
 ---
 
-### 8. Limitations
+# Limitations
 
 Due to time and scope, the prototype presentation was not fully integrated with the envisioned solution. The technical vision was not connected to the physical prototype.  
 
