@@ -52,6 +52,7 @@ We developed **AbaBreak**, a hybrid system combining a physical abacus installat
 Our design process followed an iterative, human-centered approach, moving from exploration to refinement. We began by identifying the challenge of supporting student well-being and mental health through short, meaningful breaks that encourage social interaction and focus recovery. Early research and user insights highlighted the need for low-effort, spontaneous ways to connect during long study sessions, forming the foundation for our concept.
 
 From these insights, we developed **AbaBreak**: a hybrid system combining physical and digital interaction to promote shared micro-breaks. The abacus-inspired design was chosen for its simplicity and symbolic representation of balance and participation. Through continuous prototyping, testing, and feedback, we refined both physical and digital components to strengthen their connection and usability. The final iteration, showcased at the Week 12 tradeshow, demonstrated how tangible and digital experiences can work together to create small, restorative moments that foster student connection and well-being.
+
 ---
 
 # Theoretical Foundation
