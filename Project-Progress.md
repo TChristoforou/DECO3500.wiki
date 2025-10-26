@@ -1,4 +1,9 @@
 # Progress throughout the project
+
+### Theme Selection and Early Direction (Weeks 1–3)
+
+During the first three weeks, the team explored potential project themes and ultimately selected Health as the focus area. Through initial research and discussions, we identified student well-being, particularly mental health, as a key area of interest. Observations and early survey responses indicated that university students often experience stress, fatigue, and isolation during long study sessions. This led us to explore ways of encouraging short, restorative breaks that promote social interaction and mindfulness within academic spaces.
+
 ### 1. Research and Context Exploration (Weeks 3–4)
 
 We observed student behavior in the UQ Central Library and noted long, uninterrupted study sessions with limited conversation or movement. Surveys confirmed that students wanted short, meaningful ways to take breaks that wouldn’t disrupt concentration. 
