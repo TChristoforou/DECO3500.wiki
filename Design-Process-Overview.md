@@ -33,7 +33,7 @@ Each row corresponds to a different activity (stretching, chatting, mindfulness)
 ### Digital Prototype
 A **web-based simulation** displaying live abacus activity and upcoming group breaks.  
 It shows total participants per activity and links to the Instagram page for updates.  
-No login credentials are required — access is open for those who wish to add activities for others to join.
+No login credentials are required, access is open for those who wish to add activities for others to join.
 
 ---
 
@@ -55,7 +55,7 @@ We developed **AbaBreak**, a hybrid system combining a physical abacus installat
 
 We observed student behavior in the UQ Central Library and noted long, uninterrupted study sessions with limited conversation or movement. Surveys confirmed that students wanted short, meaningful ways to take breaks that wouldn’t disrupt concentration. 
 
-This was a common theme in our own research, where many participants expressed a desire for simple, low-effort activities that could help them reset without losing focus. Several students mentioned feeling guilty or distracted when taking longer breaks, and emphasized that quick, purposeful pauses — especially when shared with others — would make it easier to maintain motivation and well-being throughout the day.  
+This was a common theme in our own research, where many participants expressed a desire for simple, low-effort activities that could help them reset without losing focus. Several students mentioned feeling guilty or distracted when taking longer breaks, and emphasized that quick, purposeful pauses, especially when shared with others — would make it easier to maintain motivation and well-being throughout the day.  
 
 Academic research also highlighted that belonging and well-being directly influence academic persistence and satisfaction. Recent Australian research shows that students’ sense of belonging in higher education is strongly influenced by their overall educational experience and opportunities to connect with peers outside of class (Crawford et al., 2023). This supports our project’s focus on fostering spontaneous, low-pressure social interactions, as creating informal spaces for connection, such as AbaBreak, directly addresses one of the key predictors of belonging identified in the study.
 
@@ -159,3 +159,6 @@ Future development could:
 - **Canva** – poster and promotional materials  
 
 The team worked in **agile sprints** with stand-ups in Weeks 8 and 10 to review progress and assign new goals.
+
+
+Crawford, J., Allen, K.-A., Sanders, T., Baumeister, R., Parker, P., Saunders, C., & Tice, D. (2024). Sense of belonging in higher education students: An Australian longitudinal study from 2013 to 2019. Studies in Higher Education, 49(3), 395-409. https://doi.org/10.1080/03075079.2023.2238006
