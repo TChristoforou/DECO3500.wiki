@@ -1,10 +1,10 @@
 # Progress throughout the project
 
-### Theme Selection and Early Direction (Weeks 1–3)
+### 1. Theme Selection and Early Direction (Weeks 1–3)
 
 During the first three weeks, the team explored potential project themes and ultimately selected Health as the focus area. Through initial research and discussions, we identified student well-being, particularly mental health, as a key area of interest. Observations and early survey responses indicated that university students often experience stress, fatigue, and isolation during long study sessions. This led us to explore ways of encouraging short, restorative breaks that promote social interaction and mindfulness within academic spaces.
 
-### 1. Research and Context Exploration (Weeks 3–4)
+### 2. Research and Context Exploration (Weeks 3–4)
 
 We observed student behavior in the UQ Central Library and noted long, uninterrupted study sessions with limited conversation or movement. Surveys confirmed that students wanted short, meaningful ways to take breaks that wouldn’t disrupt concentration. 
 
@@ -14,7 +14,7 @@ Academic research also highlighted that belonging and well-being directly influe
 
 ---
 
-### 2. Defining the Problem and Opportunity (Weeks 4–5)
+### 3. Defining the Problem and Opportunity (Weeks 4–5)
 
 We defined the core opportunity as supporting well-being through context-aware, social, and low-effort engagement.  
 Our design goals were to:
@@ -24,7 +24,7 @@ Our design goals were to:
 
 ---
 
-### 3. Ideation and Concept Development (Weeks 6–7)
+### 4. Ideation and Concept Development (Weeks 6–7)
 
 We brainstormed multiple concepts, including:
 - Lightweight games like **Jenga** or **Uno** for short study breaks.  
@@ -36,7 +36,7 @@ After a survey presenting these ideas, participants voted the **abacus concept**
 
 ---
 
-### 4. Prototyping (Weeks 8–9)
+### 5. Prototyping (Weeks 8–9)
 
 We built a physical prototype using **plastic tubes**, **wooden beads**, and **paper labels** to represent activities and timeslots.  
 In parallel, we developed a **digital interface** to mirror abacus activity, display participation counts, and connect to the Instagram feed.  
@@ -54,7 +54,7 @@ This is our status on the project at this stage:
 
 ---
 
-### 5. User Testing and Evaluation (Week 10)
+### 6. User Testing and Evaluation (Week 10)
 
 Testing was conducted at the Central Library with 5 students, in two rounds.
 
@@ -73,7 +73,7 @@ Testing was conducted at the Central Library with 5 students, in two rounds.
 
 ---
 
-### 6. Refinement (Weeks 11–12)
+### 7. Refinement (Weeks 11–12)
 
 Based on user feedback, we improved the prototype for the Week 12 tradeshow:
 - Added **different activities for each column** for better overview.  
