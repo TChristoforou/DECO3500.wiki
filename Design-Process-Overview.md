@@ -117,6 +117,11 @@ Based on user feedback, we improved the prototype for the Week 12 tradeshow:
 - Refined physical prototype for smoother bead movement and clearer labels.  
 - Redesigned digital interface for **minimal, distraction-free visuals**.
 
+This prototype did also get tested with more users. During this round, we still got some feedback for further suggestions and moderations, but overall it seemed like the adjustments from earlier moved us in a better direction:
+
+<img src="https://github.com/TChristoforou/DECO3500/blob/main/Images/UserTesting.jpeg" width="600">
+
+
 ---
 
 ### 7. Theoretical Foundation
@@ -126,6 +131,8 @@ Key theoretical connections include:
 - **Context-awareness** – interactions adapt to the location (the library).  
 - **Social translucence** – visible participation fosters awareness and belonging.  
 - **Activity traces** – the abacus and Instagram both act as persistent cues of community behavior.
+
+In addition, our design was informed by the Location Framework, which emphasizes understanding how digital and physical contexts shape human behavior and interaction. We applied this framework to AbaBreak to ensure that the experience was deeply connected to its environment: the UQ Central Library. This was done by considering how spatial, social, and technological factors influence participation, which helped us align our prototype with the real-world rhythms of the study space, supporting location-specific awareness and meaningful engagement among students.
 
 ---
 
