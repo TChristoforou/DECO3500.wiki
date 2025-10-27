@@ -45,6 +45,7 @@ The focus of AbaBreak is on fostering community and shared well-being rather tha
 Several potential risks were identified and addressed during development. Misuse of the physical installation is mitigated through clear signage explaining the project’s purpose and appropriate use. The visual language across the installation and promotional materials is inclusive, gender-neutral, and culturally sensitive.
 
 Future versions of AbaBreak may include tactile indicators or audio prompts to better support students with vision impairments, as well as remote participation options for those unable to engage physically. All physical activities are designed to be gentle and optional to minimize the risk of strain or discomfort, and signage includes reminders encouraging users to participate only within their personal limits.
+
 ---
 
 # Ethical Disclaimer
